@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="TextEditor.exe" version="1.0.0.1" publicKeyToken="2e107a4a4d75ee5e" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="TextEditor" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="TextEditor.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          Параметры манифеста UAC
+          Если нужно изменить уровень контроля учетных записей Windows, замените 
+          узел requestedExecutionLevel одним из следующих значений.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+        Если нужно использовать виртуализацию файлов и реестра для обратной
+             совместимости, удалите узел requestedExecutionLevel.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="TextEditor.exe" size="14296">
+      <assemblyIdentity name="TextEditor" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>J8GVkEqMwSuvYCowPSfiCuY3Imq8Tqg3QyiiJNlw1I0=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="TextEditor.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=SecHex-ILVJTEM\misha" issuerKeyHash="2bd0b34fec486756358e4a5acadd3ba92f2c73e3" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>W0D8qnODZ86L1c279n1opIEvR8o9qDK36GKmDkNScgU=</DigestValue></Reference></SignedInfo><SignatureValue>SB5/S8zZP25Ly1mJ1jObukn4KS9bggu4RKkq1JB/vE/uV4q2FVL4OE2M0g3iZvqtJK0tVllAKb3BH9IRaV5puGGfgu3F48VbcscbmJwoCNVAr7o3oXd/05OflFBQCtIzVq/4cQzLulUDhPycgPP2F0RWu5kjvbgyZ8PLs9RzZ7U=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>5hdpsOr1zoZtuq3PdrHapBuqNwZRsxJFGwgoiui9vidpn3fth+/4FuwqWPz7iA3gczkURfNYbwZe+66bbyogaY9Kk1nSjT6fS0++yVyMTGkBmGCDNbSuCx4jo35mLm0TJ43eXDu892d/L0DXgTvYRySp5UPEVQoxKZ0qhHuCej0=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="057252430ea662e8b732a83dca472f81a4687df6bbcdd58bce678373aafc405b" Description="" Url=""><as:assemblyIdentity name="TextEditor.exe" version="1.0.0.1" publicKeyToken="2e107a4a4d75ee5e" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=SecHex-ILVJTEM\misha</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>XWZGVqYk6g08trLkoDhMvIpJKelmjLFRXBFAhTNtJS8=</DigestValue></Reference></SignedInfo><SignatureValue>XNwdLpjcz8S0E8cX2WVVxAqswKys32KsxkXh6PEe9j0jmsJAYUb3yq3uFkbsUM8Xf9bmnxMrCiSa3HmiUx0UxEUuiZwB7ld4I5vIXViH1aQWCEjyOdBK1uyyo1FiwpE0/1Dra9PBiJN+MrH6c/YPd0oHG8LNDQ/Xe+6UeiEoic4=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>5hdpsOr1zoZtuq3PdrHapBuqNwZRsxJFGwgoiui9vidpn3fth+/4FuwqWPz7iA3gczkURfNYbwZe+66bbyogaY9Kk1nSjT6fS0++yVyMTGkBmGCDNbSuCx4jo35mLm0TJ43eXDu892d/L0DXgTvYRySp5UPEVQoxKZ0qhHuCej0=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB6TCCAVKgAwIBAgIQahIKyt2M2aNLQfIddIiTqTANBgkqhkiG9w0BAQsFADAzMTEwLwYDVQQDHigAUwBlAGMASABlAHgALQBJAEwAVgBKAFQARQBNAFwAbQBpAHMAaABhMB4XDTI2MDMzMTA5NTgzN1oXDTI3MDMzMTE1NTgzN1owMzExMC8GA1UEAx4oAFMAZQBjAEgAZQB4AC0ASQBMAFYASgBUAEUATQBcAG0AaQBzAGgAYTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA5hdpsOr1zoZtuq3PdrHapBuqNwZRsxJFGwgoiui9vidpn3fth+/4FuwqWPz7iA3gczkURfNYbwZe+66bbyogaY9Kk1nSjT6fS0++yVyMTGkBmGCDNbSuCx4jo35mLm0TJ43eXDu892d/L0DXgTvYRySp5UPEVQoxKZ0qhHuCej0CAwEAATANBgkqhkiG9w0BAQsFAAOBgQBcEvmJaFQNExcKqxLcBf3PwB5tiaNgXQLmoj8vFtX1IK7jNCbDMuguX3odYzHknmGZyO06aK6W8HB/BGH2pOTiCL6EWpfmrbnXkpa23E5jnRxAe1hSJFKbiJH52LQwV7dF7WOEv0iQs0zLx0/ldw7AHr+llSC/aVmrZERRmoK41g==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
